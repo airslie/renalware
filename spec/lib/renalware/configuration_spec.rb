@@ -40,6 +40,8 @@ describe Renalware::Configuration do
       HEIDI_LINK_ACCOUNT_URL
       HEIDI_REGION
       HELP_USER_GUIDE_LINK
+      DEMO_PASSWORD
+      SITE_NAME
     )
     original_values = env_keys_that_override_defaults.index_with { |key| ENV.fetch(key, nil) }
     env_keys_that_override_defaults.each { |key| ENV.delete(key) }
@@ -86,6 +88,22 @@ describe Renalware::Configuration do
         :replay_historical_pathology_when_new_patient_added,
         :sendgrid_api_key,
         :ukrdc_enabled
+      )
+    end
+  end
+
+  describe "branding and demo settings" do
+    it "defaults the site name and demo password" do
+      expect(config).to have_attributes(site_name: "Renalware", demo_password: "renalware")
+    end
+
+    it "reads the site name and demo password from the environment" do
+      ENV["SITE_NAME"] = "Sils Dialysis"
+      ENV["DEMO_PASSWORD"] = "secret-demo"
+
+      expect(config).to have_attributes(
+        site_name: "Sils Dialysis",
+        demo_password: "secret-demo"
       )
     end
   end

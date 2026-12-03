@@ -11,11 +11,11 @@ Rails.application.configure do
   config.active_storage.service = ENV.fetch("ACTIVE_STORAGE_SERVICE", "azure").to_sym
 
   config.action_mailer.smtp_settings = {
-    port: ENV.fetch("MAILGUN_SMTP_PORT", nil),
-    address: ENV.fetch("MAILGUN_SMTP_SERVER", nil),
-    user_name: ENV.fetch("MAILGUN_SMTP_LOGIN", nil),
-    password: ENV.fetch("MAILGUN_SMTP_PASSWORD", nil),
-    domain: ENV.fetch("HEROKU_CUSTOM_DOMAIN", nil),
+    port: ENV["SMTP_PORT"] || ENV.fetch("MAILGUN_SMTP_PORT", nil),
+    address: ENV["SMTP_ADDRESS"] || ENV.fetch("MAILGUN_SMTP_SERVER", nil),
+    user_name: ENV["SMTP_USERNAME"] || ENV.fetch("MAILGUN_SMTP_LOGIN", nil),
+    password: ENV["SMTP_PASSWORD"] || ENV.fetch("MAILGUN_SMTP_PASSWORD", nil),
+    domain: ENV["SMTP_DOMAIN"] || ENV.fetch("HEROKU_CUSTOM_DOMAIN", nil),
     authentication: :plain
   }
   config.action_mailer.delivery_method = ENV.fetch("MAIL_DELIVERY_METHOD", :smtp).to_sym
@@ -70,7 +70,9 @@ Rails.application.configure do
   # config.action_cable.allowed_request_origins = [ 'http://example.com', /http:\/\/example.*/ ]
 
   # Force all access to the app over SSL, use Strict-Transport-Security, and use secure cookies.
-  config.force_ssl = ENV["HEROKU"].present?
+  config.force_ssl = ENV["HEROKU"].present? || ENV["FORCE_SSL"] == "true"
+  # Platform health checks use plain HTTP.
+  config.ssl_options = { redirect: { exclude: ->(request) { request.path == "/up" } } }
 
   # Use the lowest log level to ensure availability of diagnostic information
   # when problems arise.

@@ -22,6 +22,7 @@ group :opentelemetry do
 end
 
 gem "autoprefixer-rails"
+gem "aws-sdk-s3", "~> 1.0", require: false
 gem "azure-blob", "~> 0.9.0"
 gem "benchmark"
 gem "bootsnap", require: false # speeds up rspec and rails server boot time in development

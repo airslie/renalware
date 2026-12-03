@@ -1,4 +1,8 @@
+require_relative "../../seeds_helper"
+
 module Renalware
+  extend SeedsHelper
+
   Rails.benchmark "Adding Demo Site Users" do
     sites = %w(Barts KCH Kent Lister)
     host_hospital_centre_id = Hospitals::Centre.where(host_site: true).order(:name).pick(:id)
@@ -12,7 +16,7 @@ module Renalware
         username: username,
         given_name: site,
         family_name: "Superuser",
-        email: "#{username}@#{site_code}.trust.uk",
+        email: "#{username}@example.invalid",
         password: Renalware.config.demo_password,
         approved: true,
         signature: "#{site} Superuser",
@@ -28,7 +32,7 @@ module Renalware
         username: username,
         given_name: site,
         family_name: "Admin",
-        email: "#{username}@#{site_code}.trust.uk",
+        email: "#{username}@example.invalid",
         password: Renalware.config.demo_password,
         approved: true,
         signature: "Dr #{site} Admin, MRCP",
@@ -44,7 +48,7 @@ module Renalware
         username: username,
         given_name: "Doctor",
         family_name: site,
-        email: "#{username}@#{site_code}.trust.uk",
+        email: "#{username}@example.invalid",
         password: Renalware.config.demo_password,
         approved: true,
         signature: "Dr #{site}",
@@ -61,7 +65,7 @@ module Renalware
         username: username,
         given_name: site,
         family_name: "Nurse",
-        email: "#{username}@#{site_code}.trust.uk",
+        email: "#{username}@example.invalid",
         password: Renalware.config.demo_password,
         approved: true,
         signature: "#{site} Nurse",
@@ -76,7 +80,7 @@ module Renalware
         username: username,
         given_name: site,
         family_name: "Guest",
-        email: "#{username}@#{site_code}.trust.uk",
+        email: "#{username}@example.invalid",
         password: Renalware.config.demo_password,
         approved: true,
         signature: "#{site} Guest",
@@ -92,12 +96,11 @@ module Renalware
       username: username,
       given_name: "Renalware",
       family_name: "Developer",
-      email: "renalware@airslie.com",
+      email: "#{username}@example.invalid",
       password: Renalware.config.demo_password,
       approved: true,
       signature: "Renalware Developer",
       professional_position: Faker::Job.position,
-      authentication_token: "eZ4sswrWAtbx6hgfiGn8",
       hospital_centre_id: host_hospital_centre_id,
       role: :devops
     )

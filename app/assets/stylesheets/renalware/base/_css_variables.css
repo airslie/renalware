@@ -12,7 +12,7 @@
   --nhs-red-lighter:          color-mix(in srgb, var(--nhs-red), white 30%);
   --nhs-dark-red:           #8a1538;
   --nhs-pink:               #ae2573;
-  --nhs-blue:               #005eb8;
+  --nhs-blue:               #1a5b8a;
   --nhs-bright-blue:        #0072ce;
   --nhs-light-blue:         #41b6e6;
   --nhs-aqua-blue:          #00a9ce;
@@ -20,6 +20,10 @@
   --nhs-light-green:        #78be20;
   --nhs-green:              #009639;
   --nhs-dark-green:         #006747;
+
+  --button-primary:         #f5b7a7;
+  --button-primary-hover:   color-mix(in srgb, var(--button-primary), black 10%);
+  --button-primary-text:    #222;
 
   --white:                  #fff;
   --black:                  #000;

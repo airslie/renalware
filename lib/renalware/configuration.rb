@@ -71,7 +71,7 @@ module Renalware
     config_accessor(:allow_qr_codes_in_letters)             { ENV.fetch("ALLOW_QR_CODES_IN_LETTERS", "false") == "true" }
     config_accessor(:enable_allergies)                      { ENV.fetch("ENABLE_ALLERGIES", "true") == "true" }
 
-    config_accessor(:site_name)             { "Renalware" }
+    config_accessor(:site_name)             { ENV.fetch("SITE_NAME", "Renalware") }
     config_accessor(:hospital_department)   { ENV.fetch("HOSPITAL_DEPARTMENT", "Renal") }
     config_accessor(:hospital_name)         { ENV.fetch("HOSPITAL_NAME", "KINGS COLLEGE HOSPITAL") }
     config_accessor(:hospital_address)      { ENV.fetch("HOSPITAL_ADDRESS", "") } # comma-delimited
@@ -403,7 +403,7 @@ module Renalware
     config_accessor(:hl7_patient_locator_strategy) do
       Configuration::HL7PatientLocatorStrategy.load_from_env
     end
-    config_accessor(:demo_password) { "renalware" }
+    config_accessor(:demo_password) { ENV.fetch("DEMO_PASSWORD", "renalware") }
     config_accessor(:password_policy_description) {
       ENV.fetch(
         "PASSWORD_POLICY_DESCRIPTION",

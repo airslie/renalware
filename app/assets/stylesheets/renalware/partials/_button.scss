@@ -18,12 +18,20 @@
 }
 
 .button {
+  background-color: var(--button-primary);
   border-radius: 2px !important;
+  color: var(--button-primary-text);
   font-size: 1rem;
   padding: 0.6rem 1.2rem;
 
-  &:hover {
-    background-color: var(--nhs-blue);
+  &:hover,
+  &:focus {
+    background-color: var(--button-primary-hover);
+    color: var(--button-primary-text);
+  }
+
+  &.dropdown::after {
+    border-color: var(--button-primary-text) transparent transparent transparent;
   }
 
   &.with-icon {
@@ -52,6 +60,7 @@
 
   &.alternative {
     background-color: var(--dashboard-muted-color);
+    color: var(--white);
   }
 }
 

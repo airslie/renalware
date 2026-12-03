@@ -17,12 +17,15 @@
   }
 
   .btn-primary {
-    @apply bg-sky-600 text-white focus:ring-blue-500;
+    @apply focus:ring-blue-500;
+    background-color: var(--button-primary);
+    color: var(--button-primary-text);
   }
 
   .btn-primary:hover,
   .btn-primary:focus {
-    @apply text-white bg-sky-700;
+    background-color: var(--button-primary-hover);
+    color: var(--button-primary-text);
   }
 
   .btn-secondary {
