@@ -120,7 +120,7 @@ end
 # From gemspec
 gem "activerecord-import", "~> 1.0"
 gem "activerecord-postgres_enum", "~> 2.0"
-gem "acts_as_list", "~> 1.1"
+gem "acts_as_list", "~> 1.2"
 gem "after_commit_everywhere"
 gem "ahoy_matey"
 gem "attr_extras"
@@ -161,7 +161,7 @@ gem "omniauth"
 gem "omniauth-entra-id" # OAuth2/OIDC against Entra ID
 gem "omniauth-ldap"
 gem "omniauth-rails_csrf_protection"
-gem "ox", "~> 2.13"
+gem "ox", "~> 2.14"
 gem "pagy", "~> 43"
 gem "pandoc-ruby", "~> 2.1.4"
 gem "paper_trail"
@@ -173,7 +173,7 @@ gem "phlex-rails"
 gem "prawn", "~> 2.5.0"
 gem "prawn-table", "~> 0.2"
 gem "psych", ">= 5.1.2" # required for ruby 3.x to avoid invalid database.yml error
-gem "puma", "~> 8.1.2" # Puma 7 may require testing due to call back changes
+gem "puma", "~> 8.1.4" # Puma 7 may require testing due to call back changes
 gem "pundit", "~> 2.5.0"
 gem "rack"
 gem "rack-attack"
