@@ -49,7 +49,7 @@ gem "fhir_stu3_models",
 # GP Connect 'Send Document' payload building and MESH API client, shared with Relay.
 # Lives in this repo for now (see gems/relay-gp_connect/README.md); has no Rails dependency.
 gem "relay-gp_connect", path: "gems/relay-gp_connect", require: "relay/gp_connect"
-gem "good_job", "~> 4.0"
+gem "good_job", "~> 4.24"
 
 gem "matrix"
 gem "roo"
@@ -120,7 +120,7 @@ end
 # From gemspec
 gem "activerecord-import", "~> 1.0"
 gem "activerecord-postgres_enum", "~> 2.0"
-gem "acts_as_list", "~> 1.1"
+gem "acts_as_list", "~> 1.2"
 gem "after_commit_everywhere"
 gem "ahoy_matey"
 gem "attr_extras"
@@ -150,7 +150,7 @@ gem "i18n" # , "~> 1.8.9"
 gem "inline_svg", "~> 1.8"
 gem "jbuilder", "~> 2.8"
 gem "jquery-rails", "~> 4.4"
-gem "liquid", "~> 5.6"
+gem "liquid", "~> 5.14"
 gem "lograge", "~> 0.11"
 gem "naught", "~> 1.1.0"
 gem "nested_form", "~> 0.3.2"
@@ -161,19 +161,19 @@ gem "omniauth"
 gem "omniauth-entra-id" # OAuth2/OIDC against Entra ID
 gem "omniauth-ldap"
 gem "omniauth-rails_csrf_protection"
-gem "ox", "~> 2.13"
+gem "ox", "~> 2.14"
 gem "pagy", "~> 43"
 gem "pandoc-ruby", "~> 2.1.4"
 gem "paper_trail"
 gem "paranoia", "~> 3.0"
 gem "pdf-reader", "~> 2.9"
-gem "pg", "~> 1.1"
+gem "pg", "~> 1.7"
 gem "pghero"
 gem "phlex-rails"
 gem "prawn", "~> 2.5.0"
 gem "prawn-table", "~> 0.2"
 gem "psych", ">= 5.1.2" # required for ruby 3.x to avoid invalid database.yml error
-gem "puma", "~> 8.1.2" # Puma 7 may require testing due to call back changes
+gem "puma", "~> 8.1.4" # Puma 7 may require testing due to call back changes
 gem "pundit", "~> 2.5.0"
 gem "rack"
 gem "rack-attack"
