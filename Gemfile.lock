@@ -22,8 +22,8 @@ PATH
 GEM
   remote: https://rubygems.org/
   specs:
-    Ascii85 (2.0.1)
-    action_text-trix (2.1.19)
+    Ascii85 (2.0.2)
+    action_text-trix (2.1.21)
       railties
     actioncable (8.1.4.1)
       actionpack (= 8.1.4.1)
@@ -102,10 +102,10 @@ GEM
       securerandom (>= 0.3)
       tzinfo (~> 2.0, >= 2.0.5)
       uri (>= 0.13.1)
-    acts_as_list (1.2.6)
+    acts_as_list (1.2.7)
       activerecord (>= 6.1)
       activesupport (>= 6.1)
-    addressable (2.9.2)
+    addressable (2.10.0)
       public_suffix (>= 2.0.2, < 8.0)
     afm (1.0.1)
     after_commit_everywhere (1.6.0)
@@ -138,7 +138,7 @@ GEM
     bcrypt (3.1.22)
     bcrypt_pbkdf (1.1.2)
     benchmark (0.5.0)
-    better_html (2.2.0)
+    better_html (2.2.1)
       actionview (>= 7.0)
       activesupport (>= 7.0)
       ast (~> 2.0)
@@ -149,9 +149,9 @@ GEM
     bindex (0.8.1)
     binding_of_caller (2.0.0)
       debug_inspector (>= 1.2.0)
-    bootsnap (1.26.1)
+    bootsnap (1.26.2)
       msgpack (~> 1.5)
-    brakeman (8.1.0)
+    brakeman (8.1.1)
       racc
     builder (3.3.0)
     bundler-audit (0.9.3)
@@ -166,7 +166,7 @@ GEM
       rack-test (>= 0.6.3)
       regexp_parser (>= 1.5, < 3.0)
       xpath (~> 3.2)
-    capybara-playwright-driver (0.5.14)
+    capybara-playwright-driver (0.5.15)
       addressable
       capybara
       playwright-ruby-client (>= 1.16.0)
@@ -191,7 +191,7 @@ GEM
     crack (1.0.1)
       bigdecimal
       rexml
-    crass (1.0.8)
+    crass (1.0.10)
     cronex (0.15.0)
       tzinfo
       unicode (>= 0.4.4.5)
@@ -237,7 +237,7 @@ GEM
       activerecord (>= 5.a)
       database_cleaner-core (~> 2.0)
     database_cleaner-core (2.1.0)
-    date (3.6.0)
+    date (3.7.0)
     date_time_precision (0.8.1)
     debug (1.11.1)
       irb (~> 1.10)
@@ -261,7 +261,7 @@ GEM
     dotenv-rails (3.2.0)
       dotenv (= 3.2.0)
       railties (>= 6.1)
-    drb (2.2.3)
+    drb (2.3.0)
     dumb_delegator (1.1.0)
     ed25519 (1.4.0)
     email_validator (2.2.4)
@@ -269,7 +269,7 @@ GEM
     enumerize (2.8.1)
       activesupport (>= 3.2)
     equalizer (0.0.11)
-    erb (6.0.7)
+    erb (6.1.0)
     erubi (1.13.1)
     et-orbi (1.4.2)
       tzinfo
@@ -309,26 +309,22 @@ GEM
     fuubar (2.5.1)
       rspec-core (~> 3.0)
       ruby-progressbar (~> 1.4)
-    globalid (1.4.0)
+    globalid (1.5.0)
       activesupport (>= 6.1)
-    good_job (4.24.1)
+    good_job (4.24.2)
       activejob (>= 6.1.0)
       activerecord (>= 6.1.0)
       concurrent-ruby (>= 1.3.1)
       fugit (>= 1.11.0)
       railties (>= 6.1.0)
       thor (>= 1.0.0)
-    google-protobuf (4.36.2)
-      bigdecimal
+    google-protobuf (4.37.0)
       rake (~> 13.3)
-    google-protobuf (4.36.2-aarch64-linux-gnu)
-      bigdecimal
+    google-protobuf (4.37.0-aarch64-linux-gnu)
       rake (~> 13.3)
-    google-protobuf (4.36.2-arm64-darwin)
-      bigdecimal
+    google-protobuf (4.37.0-arm64-darwin)
       rake (~> 13.3)
-    google-protobuf (4.36.2-x86_64-linux-gnu)
-      bigdecimal
+    google-protobuf (4.37.0-x86_64-linux-gnu)
       rake (~> 13.3)
     googleapis-common-protos-types (1.25.0)
       google-protobuf (~> 4.26)
@@ -340,7 +336,7 @@ GEM
       logger
     highline (3.1.2)
       reline
-    httparty (0.24.3)
+    httparty (0.24.4)
       csv
       mini_mime (>= 1.0.0)
       multi_xml (>= 0.5.2)
@@ -362,7 +358,7 @@ GEM
     inline_svg (1.10.0)
       activesupport (>= 3.0)
       nokogiri (>= 1.6)
-    io-console (0.9.5)
+    io-console (0.9.6)
     irb (1.19.0)
       pp (>= 0.6.0)
       prism (>= 1.3.0)
@@ -378,7 +374,7 @@ GEM
     jsbundling-rails (1.3.1)
       railties (>= 6.0.0)
     json (2.21.2)
-    jwt (3.3.0)
+    jwt (3.4.0)
       base64
     language_server-protocol (3.17.0.6)
     launchy (3.1.1)
@@ -386,7 +382,7 @@ GEM
       childprocess (~> 5.0)
       logger (~> 1.6)
     lint_roller (1.1.0)
-    liquid (5.14.0)
+    liquid (5.14.1)
       bigdecimal
       strscan (>= 3.1.1)
     logger (1.7.0)
@@ -409,11 +405,12 @@ GEM
     matrix (0.4.3)
     memoist3 (1.0.0)
     method_source (1.1.0)
-    mime-types (3.7.0)
+    mime-types (3.7.1)
       logger
       mime-types-data (~> 3.2025, >= 3.2025.0507)
-    mime-types-data (3.2026.1103)
+    mime-types-data (3.2026.1216)
     mini_mime (1.1.5)
+    mini_portile2 (2.8.9)
     minitest (6.1.0)
       drb (~> 2.0)
       prism (>= 1.5, < 3)
@@ -427,7 +424,7 @@ GEM
     net-http (0.10.0)
       net-protocol (>= 0.3.0)
       uri (>= 0.11.1)
-    net-imap (0.6.8)
+    net-imap (0.6.9)
       date
       net-protocol
     net-ldap (0.21.0)
@@ -445,6 +442,9 @@ GEM
       logger
       openssl (>= 3.2.0)
     nio4r (2.7.5)
+    nokogiri (1.19.7)
+      mini_portile2 (~> 2.8.2)
+      racc (~> 1.4)
     nokogiri (1.19.7-aarch64-linux-gnu)
       racc (~> 1.4)
     nokogiri (1.19.7-arm64-darwin)
@@ -485,31 +485,31 @@ GEM
       actionpack (>= 4.2)
       omniauth (~> 2.0)
     openssl (4.0.2)
-    opentelemetry-api (1.11.1)
+    opentelemetry-api (1.12.0)
       logger
     opentelemetry-common (0.25.2)
       opentelemetry-api (~> 1.0)
-    opentelemetry-exporter-otlp (0.37.0)
+    opentelemetry-exporter-otlp (0.37.1)
       google-protobuf (>= 3.18)
       googleapis-common-protos-types (~> 1.3)
       opentelemetry-api (~> 1.1)
       opentelemetry-common (~> 0.20)
-      opentelemetry-exporter-otlp-common (~> 0.2)
+      opentelemetry-exporter-otlp-common (~> 0.3)
       opentelemetry-sdk (~> 1.10)
       opentelemetry-semantic_conventions
-    opentelemetry-exporter-otlp-common (0.4.0)
+    opentelemetry-exporter-otlp-common (0.6.0)
       google-protobuf (>= 3.18)
       googleapis-common-protos-types (~> 1.3)
       opentelemetry-api (~> 1.1)
       opentelemetry-common (~> 0.20)
-    opentelemetry-exporter-otlp-metrics (0.15.0)
+    opentelemetry-exporter-otlp-metrics (0.15.1)
       google-protobuf (>= 3.18, < 5.0)
       googleapis-common-protos-types (~> 1.3)
       opentelemetry-api (~> 1.1)
       opentelemetry-common (~> 0.20)
-      opentelemetry-exporter-otlp-common (~> 0.2)
+      opentelemetry-exporter-otlp-common (~> 0.4)
       opentelemetry-metrics-api (~> 0.2)
-      opentelemetry-metrics-sdk (~> 0.5)
+      opentelemetry-metrics-sdk (~> 0.22)
       opentelemetry-sdk (~> 1.2)
       opentelemetry-semantic_conventions
     opentelemetry-helpers-sql (0.4.0)
@@ -543,7 +543,7 @@ GEM
       opentelemetry-instrumentation-base (~> 0.25)
     opentelemetry-instrumentation-net_http (0.30.0)
       opentelemetry-instrumentation-base (~> 0.25)
-    opentelemetry-instrumentation-pg (0.37.1)
+    opentelemetry-instrumentation-pg (0.37.2)
       opentelemetry-helpers-sql
       opentelemetry-helpers-sql-processor (>= 0.5.1, < 1.0)
       opentelemetry-instrumentation-base (~> 0.25)
@@ -562,8 +562,9 @@ GEM
       opentelemetry-api (~> 1.0)
     opentelemetry-metrics-api (0.10.0)
       opentelemetry-api (~> 1.0)
-    opentelemetry-metrics-sdk (0.22.0)
+    opentelemetry-metrics-sdk (0.22.1)
       opentelemetry-api (~> 1.1)
+      opentelemetry-common (~> 0.23)
       opentelemetry-metrics-api (~> 0.10.0)
       opentelemetry-sdk (~> 1.13.0)
     opentelemetry-registry (0.6.3)
@@ -578,7 +579,7 @@ GEM
       opentelemetry-api (~> 1.0)
     orm_adapter (0.5.0)
     ostruct (0.6.3)
-    ox (2.14.29)
+    ox (2.14.30)
       bigdecimal (>= 3.0)
     packwerk (3.3.1)
       activesupport (>= 6.0)
@@ -591,7 +592,7 @@ GEM
       parser
       prism (>= 1.4.0)
       zeitwerk (>= 2.6.1)
-    pagy (43.8.3)
+    pagy (43.8.9)
       json
       uri
       yaml
@@ -611,20 +612,22 @@ GEM
       afm (>= 0.2.1, < 2)
       hashery (~> 2.0)
       ttfunk
-    pg (1.7.0)
-    pg (1.7.0-aarch64-linux)
-    pg (1.7.0-arm64-darwin)
-    pg (1.7.0-x86_64-linux)
+    pg (1.7.1)
+    pg (1.7.1-aarch64-linux)
+    pg (1.7.1-arm64-darwin)
+    pg (1.7.1-x86_64-linux)
     pghero (4.1.0)
       activerecord (>= 7.2)
-    phlex (2.4.1)
-      refract (~> 1.0)
+    phlex (3.0.0)
+      erb (>= 5.0.2)
+      rake (>= 13.0)
+      refract (~> 2.0.0)
       zeitwerk (~> 2.7)
-    phlex-rails (2.4.0)
-      phlex (~> 2.4.0)
-      railties (>= 7.1, < 9)
+    phlex-rails (3.0.0)
+      phlex (~> 3.0.0)
+      railties (>= 8.0, < 9)
       zeitwerk (~> 2.7)
-    playwright-ruby-client (1.65.0)
+    playwright-ruby-client (1.65.1)
       base64
       concurrent-ruby (>= 1.1.6)
       mime-types (>= 3.0)
@@ -644,11 +647,11 @@ GEM
       reline (>= 0.6.0)
     pry-rails (0.3.11)
       pry (>= 0.13.0)
-    psych (5.5.0)
+    psych (5.5.2)
       date
       stringio
-    public_suffix (7.0.5)
-    puma (8.1.2)
+    public_suffix (7.1.0)
+    puma (8.1.4)
       nio4r (~> 2.0)
     pundit (2.5.2)
       activesupport (>= 3.0.0)
@@ -658,7 +661,7 @@ GEM
       railties (>= 4.2)
     raabro (1.5.0)
     racc (1.8.1)
-    rack (3.2.8)
+    rack (3.2.9)
     rack-attack (6.8.0)
       rack (>= 1.0, < 4)
     rack-protection (4.2.2)
@@ -697,7 +700,7 @@ GEM
     rails-html-sanitizer (1.7.2)
       loofah (~> 2.25, >= 2.25.3)
       nokogiri (>= 1.15.7, != 1.16.7, != 1.16.6, != 1.16.5, != 1.16.4, != 1.16.3, != 1.16.2, != 1.16.1, != 1.16.0.rc1, != 1.16.0)
-    rails-i18n (8.1.0)
+    rails-i18n (8.1.2)
       i18n (>= 0.7, < 2)
       railties (>= 8.0.0, < 9)
     railties (8.1.4.1)
@@ -715,7 +718,7 @@ GEM
       activerecord (>= 7.2)
       activesupport (>= 7.2)
       i18n
-    rbs (4.2.0)
+    rbs (4.3.0)
       logger
       prism (>= 1.6.0)
       tsort
@@ -724,18 +727,18 @@ GEM
       prism (>= 1.6.0)
       rbs (>= 4.0.0)
       tsort
-    refract (1.2.0)
-      prism
+    refract (2.0.0)
+      prism (>= 1.0)
       zeitwerk
     regexp_parser (2.13.4)
-    reline (0.7.0)
-      io-console (~> 0.5)
+    reline (0.8.0)
+      io-console (~> 0.9)
     request_store (1.7.0)
       rack (>= 1.4)
     responders (3.2.1)
       actionpack (>= 7.0)
       railties (>= 7.0)
-    rexml (3.4.4)
+    rexml (3.4.8)
     roo (3.0.0)
       base64 (~> 0.2)
       csv (~> 3)
@@ -842,8 +845,11 @@ GEM
     rubydex (0.4.4-x86_64-linux)
     rubyntlm (0.6.8)
       base64
-    rubyzip (3.7.0)
+    rubyzip (3.7.1)
     safely_block (1.0.0)
+    sass-embedded (1.108.2)
+      google-protobuf (~> 4.31)
+      rake (~> 13.3)
     sass-embedded (1.108.2-aarch64-linux-gnu)
       google-protobuf (~> 4.31)
     sass-embedded (1.108.2-arm64-darwin)
@@ -909,10 +915,10 @@ GEM
     stackprof (0.2.28)
     store_model (4.6.2)
       activerecord (>= 7.0)
-    stringio (3.2.0)
+    stringio (3.2.3)
     strong_migrations (2.8.0)
       activerecord (>= 7.2)
-    strscan (3.1.8)
+    strscan (3.2.0)
     sys-uname (1.5.1)
       ffi (~> 1.1)
       memoist3 (~> 1.0.0)
@@ -926,7 +932,7 @@ GEM
     temple (0.10.7)
     terminal-table (4.0.0)
       unicode-display_width (>= 1.1.1, < 4)
-    terser (1.2.8)
+    terser (1.2.9)
       execjs (>= 0.3.0, < 3)
     test-prof (1.6.4)
       logger
@@ -947,9 +953,9 @@ GEM
     unicode-display_width (3.3.0)
       unicode-emoji (~> 4.3)
     unicode-emoji (4.3.0)
-    uri (1.1.2)
+    uri (1.1.3)
     useragent (0.16.11)
-    validates_timeliness (8.0.0)
+    validates_timeliness (8.0.1)
       activemodel (>= 8.0.0, < 9)
       timeliness (>= 0.3.10, < 1)
     vcr (6.4.1)
@@ -989,7 +995,7 @@ GEM
     xpath (3.2.0)
       nokogiri (~> 1.8)
     yaml (0.4.0)
-    yard (0.9.45)
+    yard (0.9.47)
     zeitwerk (2.8.3)
 
 PLATFORMS
@@ -1002,7 +1008,7 @@ PLATFORMS
 DEPENDENCIES
   activerecord-import (~> 1.0)
   activerecord-postgres_enum (~> 2.0)
-  acts_as_list (~> 1.1)
+  acts_as_list (~> 1.2)
   after_commit_everywhere
   ahoy_matey
   attr_extras
@@ -1047,7 +1053,7 @@ DEPENDENCIES
   friendly_id (~> 5.3)
   fugit (>= 1.1)
   fuubar
-  good_job (~> 4.0)
+  good_job (~> 4.24)
   groupdate (>= 4.2, < 7)
   hashdiff (~> 1.2)
   httparty
@@ -1059,7 +1065,7 @@ DEPENDENCIES
   jsbundling-rails (~> 1.0)
   json (~> 2.21.2)
   launchy
-  liquid (~> 5.6)
+  liquid (~> 5.14)
   lograge (~> 0.11)
   matrix
   naught (~> 1.1.0)
@@ -1082,21 +1088,21 @@ DEPENDENCIES
   opentelemetry-instrumentation-rails
   opentelemetry-metrics-sdk
   opentelemetry-sdk
-  ox (~> 2.13)
+  ox (~> 2.14)
   packwerk
   pagy (~> 43)
   pandoc-ruby (~> 2.1.4)
   paper_trail
   paranoia (~> 3.0)
   pdf-reader (~> 2.9)
-  pg (~> 1.1)
+  pg (~> 1.7)
   pghero
   phlex-rails
   prawn (~> 2.5.0)
   prawn-table (~> 0.2)
   pry-rails
   psych (>= 5.1.2)
-  puma (~> 8.1.2)
+  puma (~> 8.1.4)
   pundit (~> 2.5.0)
   query_count
   rack
